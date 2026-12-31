@@ -8,6 +8,6 @@ try:
     print(seconds)
     time.sleep(1)
     seconds=seconds-1
-    print("Done!")
+    print("\nDone!")
 except KeyboardInterrupt:
    print("\nAlright")
