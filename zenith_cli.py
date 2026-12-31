@@ -1,13 +1,23 @@
 import time
-import subprocess
 
-minutes=int(input("How many minutes?"))
-seconds= minutes*60
-try:
-  while seconds>60:
-    print(seconds)
+minutes=input("Minutes or Seconds? (m/s):")
+if minutes == "m":
+    minutes=int(input("Enter the number of minutes:"))
+    seconds=minutes*60
+    print("seconds")
     time.sleep(1)
     seconds=seconds-1
-    print("\nDone!")
+elif minutes =="s":
+    seconds=int(input("Enter the number of seconds:"))
+    print("seconds")
+    time.sleep(1)
+    seconds=seconds-1
+
+try:
+    while seconds > 0:
+        print(f"Time left: {seconds} seconds")
+        time.sleep(1)
+        seconds=seconds-1
+    print("Done!")
 except KeyboardInterrupt:
-   print("\nAlright")
+    print("Timer stopped.")
