@@ -1,6 +1,6 @@
 import time
 
-minutes=int(input("How many minutes?")
+minutes=int(input("How many minutes?"))
 seconds= minutes*60
 while seconds>60:
   print(seconds)
