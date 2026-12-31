@@ -1,4 +1,4 @@
-import time:
+import time
 
 minutes=int(input("How many minutes?")
 seconds= minutes*60
